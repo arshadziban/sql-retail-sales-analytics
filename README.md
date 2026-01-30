@@ -31,7 +31,7 @@ This project analyzes retail transaction data with SQL to address business quest
 
 ## Importing the CSV into a SQL Table
 
-The raw dataset in [online_retail.csv](online_retail.csv) should be imported into a SQL table before analysis. Create a table that matches the CSV schema, then load the file using your database’s import tool or CLI. Ensure data types are defined to handle missing values and non-numeric entries appropriately.
+The raw dataset in CSV format should be imported into a SQL table before analysis. Create a table that matches the CSV schema, then load the file using your database’s import tool or CLI. Ensure data types are defined to handle missing values and non-numeric entries appropriately.
 
 ## Dataset Overview
 
